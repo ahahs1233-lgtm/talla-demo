@@ -1,0 +1,6 @@
+{
+  "name": "طلة — دار أزياء عصرية",
+  "description": "متجر طلة للأزياء الراقية بلمسة عراقية وإضاءة سينمائية دافئة — أزياء نسائية، رجالية، وإكسسوارات مختارة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
